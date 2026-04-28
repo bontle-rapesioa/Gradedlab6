@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Validation</title>
+    <style>
+            /* Page font styling */
+        body { 
+            font-family: Arial, sans-serif;
+        }
+
+        /* Form container */
+        fieldset {
+            border: 1px solid #ccc; 
+            width: 400px; 
+            padding: 20px; 
+        }
+
+        /* Row layout for label + input */
+        .row { 
+            display: flex; 
+            align-items: center; 
+            margin-bottom: 10px; 
+        }
+
+        /* Label styling */
+        label { 
+            background-color: #4A76C5; 
+            color: white; 
+            padding: 5px 10px; 
+            border-radius: 5px; 
+            width: 100px; 
+            text-align: center; 
+            margin-right: 10px;
+        }
+
+        /* Text input fields */
+        input[type="text"] { 
+            background-color: #4A76C5; 
+            color: white; 
+            border: none; 
+            padding: 8px; 
+            flex-grow: 1; 
+            border-radius: 2px;
+        }
+
+        /* Submit button styling */
+        input[type="submit"] {   
+            background-color: #4A76C5; 
+            color: white;     
+            border: none; 
+            padding: 10px 20px; 
+            border-radius: 8px;    
+            float: right; 
+            cursor: pointer; 
+            font-weight: bold; 
+        }
+    </style>
+    
+</head>
+<body>
+    <form action="/protectaccess" method="post">
+        <fieldset>
+            <div class="row">
+                <label>Name</label>
+                <input type="text" name="name" />
+            </div>
+            <div class="row">
+                <label>Password</label>
+                <input type="text" name="pw" />
+            </div>
+            <div class="row">
+                <label>ID number</label>
+                <input type="text" name="IDnumber" />
+            </div>
+            <input type="submit" value="Submit" />
+        </fieldset>
+    </form>
+</body>
+</html>
